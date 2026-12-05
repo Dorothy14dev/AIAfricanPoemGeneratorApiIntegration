@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <link rel="stylesheet" href="src/styles.css" />
+
+    <title>AI Poem Generator</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>AI African Poem Generator</h1>
+      </header>
+
+      <main>
+        <form id="poem-generator-form">
+          <input
+            id="user-instructions"
+            type="text"
+            placeholder="Enter the topic of the African poem"
+            autofocus
+            required
+            autocomplete="off"
+            class="instructions"
+            id="user-instructions"
+          />
+          <input type="submit" class="submit-button" />
+        </form>
+        <div id="poem" class="poem"></div>
+      </main>
+      <footer>
+        <span class="footnote">This project was coded by</span>
+        <a href="#" target="_blank">Dorothy Ngosohna Sohna</a>,
+        <span class="footnote">is</span>
+        <a href="" target="_blank">Open Sourced on GitHub</a>
+        <span class="footnote">and </span>
+        <a href="" target="_blank">hosted on Netlify</a>
+      </footer>
+    </div>
+    <script src="src/index.js"></script>
+  </body>
+</html>
